@@ -1,0 +1,47 @@
+<?xml version='1.0' encoding='utf-8'?>
+<mxfile host="app.diagrams.net">
+  <diagram name="CampusConnect Database ERD">
+    <mxGraphModel grid="1" gridSize="10" page="1" pageWidth="1169" pageHeight="827">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="title" value="CampusConnect - Entity Relationship Diagram" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FFF2CC;strokeColor=#17365D;fontColor=#17365D;fontSize=14;" vertex="1" parent="1">
+          <mxGeometry x="280" y="20" width="520" height="50" as="geometry" />
+        </mxCell>
+        <mxCell id="users" value="USERS&lt;br&gt;PK user_id&lt;br&gt;first_name&lt;br&gt;last_name&lt;br&gt;email (UNIQUE)&lt;br&gt;password_hash&lt;br&gt;created_at" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#DAE8FC;strokeColor=#17365D;fontColor=#17365D;fontSize=14;" vertex="1" parent="1">
+          <mxGeometry x="380" y="100" width="260" height="180" as="geometry" />
+        </mxCell>
+        <mxCell id="courses" value="COURSES&lt;br&gt;PK course_id&lt;br&gt;FK user_id&lt;br&gt;course_code&lt;br&gt;course_name&lt;br&gt;credit_hours&lt;br&gt;semester&lt;br&gt;academic_year" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#D5E8D4;strokeColor=#17365D;fontColor=#17365D;fontSize=14;" vertex="1" parent="1">
+          <mxGeometry x="190" y="340" width="260" height="190" as="geometry" />
+        </mxCell>
+        <mxCell id="graduation" value="GRADUATION_REQUIREMENTS&lt;br&gt;PK requirement_id&lt;br&gt;FK user_id&lt;br&gt;requirement_name&lt;br&gt;required_credits&lt;br&gt;completed_credits" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#D5E8D4;strokeColor=#17365D;fontColor=#17365D;fontSize=14;" vertex="1" parent="1">
+          <mxGeometry x="700" y="340" width="320" height="170" as="geometry" />
+        </mxCell>
+        <mxCell id="assignments" value="ASSIGNMENTS&lt;br&gt;PK assignment_id&lt;br&gt;FK course_id&lt;br&gt;title&lt;br&gt;description&lt;br&gt;due_date&lt;br&gt;priority&lt;br&gt;status&lt;br&gt;created_at" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#DAE8FC;strokeColor=#17365D;fontColor=#17365D;fontSize=14;" vertex="1" parent="1">
+          <mxGeometry x="20" y="600" width="250" height="200" as="geometry" />
+        </mxCell>
+        <mxCell id="schedules" value="SCHEDULES&lt;br&gt;PK schedule_id&lt;br&gt;FK course_id&lt;br&gt;day_of_week&lt;br&gt;start_time&lt;br&gt;end_time&lt;br&gt;location" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#DAE8FC;strokeColor=#17365D;fontColor=#17365D;fontSize=14;" vertex="1" parent="1">
+          <mxGeometry x="340" y="600" width="250" height="180" as="geometry" />
+        </mxCell>
+        <mxCell id="grades" value="GRADES&lt;br&gt;PK grade_id&lt;br&gt;FK course_id (UNIQUE)&lt;br&gt;letter_grade&lt;br&gt;grade_points&lt;br&gt;recorded_at" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#DAE8FC;strokeColor=#17365D;fontColor=#17365D;fontSize=14;" vertex="1" parent="1">
+          <mxGeometry x="670" y="600" width="260" height="160" as="geometry" />
+        </mxCell>
+        <mxCell id="edge0" value="1 to 0..N" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;endArrow=block;strokeColor=#17365D;" edge="1" parent="1" source="users" target="courses">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="edge1" value="1 to 0..N" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;endArrow=block;strokeColor=#17365D;" edge="1" parent="1" source="users" target="graduation">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="edge2" value="1 to 0..N" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;endArrow=block;strokeColor=#17365D;" edge="1" parent="1" source="courses" target="assignments">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="edge3" value="1 to 0..N" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;endArrow=block;strokeColor=#17365D;" edge="1" parent="1" source="courses" target="schedules">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="edge4" value="1 to 0..1" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;endArrow=block;strokeColor=#17365D;" edge="1" parent="1" source="courses" target="grades">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>

@@ -334,3 +334,41 @@ Requirements documentation prepared for instructor review.
 
 Historical Scrum meeting dates remain unverified.
 Functional implementation is planned for future development.
+
+---
+
+## Project 4 - Cloud-Based Software Architecture
+
+Sprint 4 establishes the proposed technical
+architecture for CampusConnect.
+
+### Architecture Deliverables
+
+- Three-tier cloud-based architecture.
+- Frontend, backend and PostgreSQL container design.
+- Six application components.
+- Proposed application file structure.
+- Six relational database tables.
+- Two database views.
+- Editable architecture and ER diagrams.
+- Product backlog and Scrum documentation.
+
+### Project 4 Files
+
+- [Architecture Documentation](Project4/ARCHITECTURE.md)
+- [PostgreSQL Database Schema](Project4/DATABASE_SCHEMA.sql)
+- [Architecture Diagram](Project4/diagrams/architecture.drawio)
+- [Database ER Diagram](Project4/diagrams/database_erd.drawio)
+- [Product Backlog](Project4/PRODUCT_BACKLOG.md)
+- [Scrum Documentation 1](Project4/minutes_1.md)
+- [Scrum Documentation 2](Project4/minutes_2.md)
+- [Scrum Documentation 3](Project4/minutes_3.md)
+- [Sprint 4 Final Review](Project4/SPRINT_4_REVIEW.md)
+
+### Development Status
+
+Sprint 4 documents the proposed architecture.
+Functional implementation, container execution,
+database testing and cloud deployment remain
+future development activities.
+
