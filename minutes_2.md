@@ -62,3 +62,5 @@ documentation have also been prepared.
 The progress described reflects work observed on
 December 1, 2026, rather than verified September
 meeting activity.
+
+**Proposed Scrum date:** September 28, 2026

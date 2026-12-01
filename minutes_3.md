@@ -65,3 +65,5 @@ security, and application testing.
 This review document reflects the current project
 deliverables. Historical meeting dates and final
 submission have not been verified.
+
+**Proposed Scrum date:** October 5, 2026

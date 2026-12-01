@@ -68,3 +68,5 @@ documentation, testing, and repository management.
 This document records the planning scope and proposed
 tasks. The original planned meeting date is not a
 verified date of attendance or completed review.
+
+**Proposed Scrum date:** September 21, 2026
