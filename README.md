@@ -304,3 +304,33 @@ Scrum documentation.
 
 The prototypes represent proposed functionality
 rather than a fully implemented application.
+
+---
+
+# Project 3 - Features, Personas, Scenarios and User Stories
+
+## Sprint 3: Requirements Analysis
+
+- Student: Jordan Rashawn Flowers
+- Course: CSCI 4221 - Software Engineering
+- Instructor: Professor Hu
+- Group: 7
+- Product: CampusConnect
+
+### Project 3 Deliverables
+
+| Document | Description |
+| --- | --- |
+| [Requirements Analysis](project3/FEATURES_PERSONAS_SCENARIOS_USER_STORIES.md) | Six features, four personas, four scenarios and six user stories |
+| [Product Backlog](project3/PRODUCT_BACKLOG.md) | Sprint tasks and individual responsibilities |
+| [Scrum 1](project3/minutes_1.md) | Sprint planning documentation |
+| [Scrum 2](project3/minutes_2.md) | Requirements progress documentation |
+| [Scrum 3](project3/minutes_3.md) | Sprint retrospective documentation |
+| [Sprint 3 Review](project3/SPRINT_3_REVIEW.md) | Final deliverable summary |
+
+### Project Status
+
+Requirements documentation prepared for instructor review.
+
+Historical Scrum meeting dates remain unverified.
+Functional implementation is planned for future development.
