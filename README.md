@@ -246,3 +246,61 @@ GitHub: https://github.com/JordannRashawn
 Project 1 - Initial Planning and Repository Setup
 
 Development Status: Planning Phase
+
+---
+
+# Project 2 - Prototyping and Scrum Method
+
+## Sprint 2: CampusConnect
+
+- Announcement: September 18, 2026
+- Original Due Date: October 9, 2026
+- Group: 7
+- Product Owner and Developer: Jordan Rashawn Flowers
+- ScrumMaster: Professor Hu
+
+## Project 2 Documentation
+
+| Document | Description |
+|---|---|
+| [Product Backlog](PRODUCT_BACKLOG.md) | Sprint tasks and assignments |
+| [User Types](USER_TYPES.md) | Users and proposed interactions |
+| [Prototype Design](PROTOTYPE_DESIGN.md) | Six visual prototypes and design descriptions |
+| [Scrum Minutes 1](minutes_1.md) | Planning and task assignments |
+| [Scrum Minutes 2](minutes_2.md) | Prototype development review |
+| [Scrum Minutes 3](minutes_3.md) | Final prototype review |
+| [Sprint 2 Review](SPRINT_2_REVIEW.md) | Deliverables and retrospective |
+
+## CampusConnect Prototype Gallery
+
+### Login and Registration
+
+![Login](prototypes/01_login.png)
+
+### Student Dashboard
+
+![Dashboard](prototypes/02_dashboard.png)
+
+### Assignment Management
+
+![Assignments](prototypes/03_assignments.png)
+
+### Course Schedule
+
+![Schedule](prototypes/04_schedule.png)
+
+### GPA Calculator
+
+![GPA Calculator](prototypes/05_gpa_calculator.png)
+
+### Graduation Progress
+
+![Graduation Progress](prototypes/06_graduation_progress.png)
+
+## Sprint 2 Deliverable
+
+Six AI-assisted visual prototypes and supporting
+Scrum documentation.
+
+The prototypes represent proposed functionality
+rather than a fully implemented application.
