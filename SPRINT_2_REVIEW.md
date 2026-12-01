@@ -101,3 +101,22 @@ The prototypes are AI-assisted static mockups.
 The documentation reflects the deliverables available
 on December 1, 2026. Completion within the original
 sprint period has not been verified.
+
+## Final Sprint 2 Assessment
+
+- Review date: December 1, 2026
+- Product: CampusConnect
+- Group: 7
+- Developer: Jordan Rashawn Flowers
+- ScrumMaster: Professor Hu
+- Six visual prototypes reviewed.
+- Product backlog and individual tasks documented.
+- Three Scrum documentation drafts uploaded.
+- Proposed Scrum schedule documented.
+- GitHub repository upload verified.
+- Historical Scrum session dates remain unconfirmed.
+- Final GeorgiaView submission pending.
+
+The visual prototype deliverables are ready for
+instructor review. Functional implementation will
+continue in subsequent course projects.
